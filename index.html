@@ -7,13 +7,21 @@ dialog video,dialog img{max-width:1200px;margin:0 auto}
 dialog section>a{display:block}
 dialog section>a.pill{display:inline-block}footer{border-top:1px solid #ccc}dialog{width:100%;height:100%;max-width:none;max-height:none;border:none;padding:0}body:has(dialog[open]){overflow:hidden}dialog button{position:fixed;right:3vw;top:20px;background:white}dialog p{margin-bottom:36px}nav a:last-child{border-bottom:1px solid}
 @media(max-width:760px){nav{gap:13px;font-size:13px}article{height:clamp(590px,133vw,800px);padding:42px 5vw 24px}h1{font-size:17vw}#render{width:104%;top:62%;max-height:50%;object-fit:contain}.pill{margin-top:17px;padding:12px 18px}.foot{font-size:14px}.row{gap:7px}button{width:36px;height:36px}#grid,.pair{grid-template-columns:1fr;gap:32px}section{padding:44px 5vw}small{font-size:10px}}
+#about{align-items:center;gap:clamp(32px,7vw,140px);max-width:1620px;margin:auto}
+#about figure{position:relative;aspect-ratio:4/5;margin:0;width:100%;max-width:540px;justify-self:center;background:#828282}
+#about img{position:absolute;width:125%;height:auto;left:-10.5%;top:-32.5%;filter:grayscale(1) brightness(1.06) contrast(1.14)}
+#about h2{margin:0 0 24px}
+@media(max-width:760px){#about{grid-template-columns:minmax(0,1fr)}#about h2{margin-bottom:16px}}
 </style>
 <main id=top><header><a href="#top"><b>DM</b></a><nav><a href="#work">Work</a><a href="#motion">Motion</a><a href="#about">About</a><a href="https://kwmin23e07.myportfolio.com/about-time">Contact ↗</a></nav></header>
 <article><div><h1>Daniel Min</h1><p>Industrial Designer</p><a class=pill href="#work">Selected work　↓</a></div><img id=render src=hero.webp alt="BEOHOME 2 camera finishes">
 <div class="row foot"><a id=feature href="#p0">BEOHOME 2 ↗</a><div class=row><small id=num>01 / 03</small><button aria-label=Previous onclick="slide(-1)">←</button><button aria-label=Next onclick="slide(1)">→</button></div></div></article></main>
 <section id=work><h2>Selected work</h2><div id=grid></div></section>
 <section id=motion><h2>Design in motion</h2><div class=pair><div><video autoplay muted playsinline controls loop preload=metadata width="974" height="618" aria-label="BEOHOME 2" src="8b.mp4?v=2"></video><h3>BEOHOME 2</h3></div><div><video autoplay muted playsinline controls loop preload=metadata width="1200" height="1240" aria-label="Xbox Elite Series 2" src="0c.mp4"></video><h3>Xbox Elite Series 2</h3></div></div><a class=pill href="https://www.youtube.com/watch?v=_YUbFOS8W-A">Banji process film ↗</a></section>
-<section id=about class=pair><h2>About Daniel</h2><div><p>I design consumer electronics and everyday objects. I start by learning how people use them, then work through sketches, physical prototypes and CAD to refine the details they touch.</p><a class=pill href="https://kwmin23e07.myportfolio.com/about-time">Get in touch ↗</a>　<a href="https://kwmin23e07.myportfolio.com/resume">Résumé ↗</a></div></section><footer>© Daniel Min<a href="#top">Back to top ↑</a></footer>
+<section id=about class=pair>
+  <figure><img src="daniel-min.png" width="1200" height="1800" loading="lazy" alt="Daniel Min in a dark blazer"></figure>
+  <div><h2>About Daniel</h2><p>I design consumer electronics and everyday objects. I start by learning how people use them, then work through sketches, physical prototypes and CAD to refine the details they touch.</p><a class=pill href="https://kwmin23e07.myportfolio.com/about-time">Get in touch ↗</a>　<a href="https://kwmin23e07.myportfolio.com/resume">Résumé ↗</a></div>
+</section><footer>© Daniel Min<a href="#top">Back to top ↑</a></footer>
 <dialog id=detail><button aria-label="Close project" onclick="detail.close()">×</button><section id=content></section></dialog>
 <script src=counts.js></script><script>
 const names=['BEOHOME 2','MAVI Gym Organizer','Banji','Xbox Elite Series 2','Marmon','Messenger Laptop Bag','Fine Artworks','3D Modeling & Rendering'],years=[2024,2023,2024,2025,2023,2024,2025,2025],copy=[

@@ -1,13 +1,18 @@
 <!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Daniel Min — Industrial Designer</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#161616;font:16px Arial,sans-serif}a{color:inherit;text-decoration:none}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between}header,footer{padding:24px 5vw}header{position:relative;z-index:2}nav{gap:3vw;font-size:15px}a:hover,button:hover{color:#bf4315}b{font-size:24px;letter-spacing:-1.6px}b:after{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff5421;margin-left:3px}main{background:#e1e1e1;position:relative;isolation:isolate;overflow:hidden}article{height:clamp(560px,46vw,850px);padding:8vw 5vw 3vw;display:flex;flex-direction:column;align-items:start;justify-content:space-between}#render{position:absolute;right:-2%;top:51%;transform:translateY(-50%);width:63%;z-index:-1;mix-blend-mode:darken}h1,h2,h3,p{margin:0;font-weight:400}h1{font-size:7.8vw;letter-spacing:-.085em;line-height:1;margin-left:-.055em}p{line-height:1.42;font-size:clamp(18px,1.6vw,30px);letter-spacing:-.035em;max-width:32em}small,button{font:12px monospace;letter-spacing:.05em;text-transform:uppercase}button{background:none;border:1px solid;border-radius:50%;width:44px;height:44px;cursor:pointer;font:22px Arial}.row{gap:16px}.foot{width:100%}.pill{display:inline-block;background:#181818;color:white;border-radius:40px;padding:15px 23px;margin-top:32px;font-size:15px}.pill:hover{background:#be4316;color:white}section{padding:68px 5vw}h2{font-size:clamp(40px,5vw,96px);letter-spacing:-.07em;margin-bottom:38px}#grid,.pair{display:grid;grid-template-columns:1fr 1fr;gap:48px 2vw}img,video{width:100%;display:block}#grid img{aspect-ratio:4/3;object-fit:cover;transition:.6s}#grid a:hover img{transform:scale(1.035)}figure{margin:0 0 15px;overflow:hidden}h3{font-size:clamp(20px,1.85vw,42px);letter-spacing:-.05em}#motion{background:#191919;color:white}video{aspect-ratio:4/3;background:#101010;margin-bottom:16px}footer{border-top:1px solid #ccc}dialog{width:100%;height:100%;max-width:none;max-height:none;border:none;padding:0}body:has(dialog[open]){overflow:hidden}dialog button{position:fixed;right:3vw;top:20px;background:white}dialog img{margin:12px auto;max-width:1200px}dialog p{margin-bottom:36px}nav a:last-child{border-bottom:1px solid}
+*{box-sizing:border-box}body{margin:0;color:#161616;font:16px Arial,sans-serif}a{color:inherit;text-decoration:none}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between}header,footer{padding:24px 5vw}header{position:relative;z-index:2}nav{gap:3vw;font-size:15px}a:hover,button:hover{color:#bf4315}b{font-size:24px;letter-spacing:-1.6px}b:after{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff5421;margin-left:3px}main{background:#e1e1e1;position:relative;isolation:isolate;overflow:hidden}article{height:clamp(560px,46vw,850px);padding:8vw 5vw 3vw;display:flex;flex-direction:column;align-items:start;justify-content:space-between}#render{position:absolute;right:-2%;top:51%;transform:translateY(-50%);width:63%;z-index:-1;mix-blend-mode:darken}h1,h2,h3,p{margin:0;font-weight:400}h1{font-size:7.8vw;letter-spacing:-.085em;line-height:1;margin-left:-.055em}p{line-height:1.42;font-size:clamp(18px,1.6vw,30px);letter-spacing:-.035em;max-width:32em}small,button{font:12px monospace;letter-spacing:.05em;text-transform:uppercase}button{background:none;border:1px solid;border-radius:50%;width:44px;height:44px;cursor:pointer;font:22px Arial}.row{gap:16px}.foot{width:100%}.pill{display:inline-block;background:#181818;color:white;border-radius:40px;padding:15px 23px;margin-top:32px;font-size:15px}.pill:hover{background:#be4316;color:white}section{padding:68px 5vw}h2{font-size:clamp(40px,5vw,96px);letter-spacing:-.07em;margin-bottom:38px}#grid,.pair{display:grid;grid-template-columns:1fr 1fr;gap:48px 2vw}img,video{width:100%;display:block}#grid img{aspect-ratio:4/3;object-fit:cover;transition:.6s}#grid a:hover img{transform:scale(1.035)}figure{margin:0 0 15px;overflow:hidden}h3{font-size:clamp(20px,1.85vw,42px);letter-spacing:-.05em}#motion{background:#191919;color:white}video{height:auto;background:#191919}
+#motion video{margin-bottom:16px}
+@media(min-width:761px){#motion .pair{grid-template-columns:minmax(0,1.6286fr) minmax(0,1fr)}}
+dialog video,dialog img{max-width:1200px;margin:0 auto}
+dialog section>a{display:block}
+dialog section>a.pill{display:inline-block}footer{border-top:1px solid #ccc}dialog{width:100%;height:100%;max-width:none;max-height:none;border:none;padding:0}body:has(dialog[open]){overflow:hidden}dialog button{position:fixed;right:3vw;top:20px;background:white}dialog p{margin-bottom:36px}nav a:last-child{border-bottom:1px solid}
 @media(max-width:760px){nav{gap:13px;font-size:13px}article{height:clamp(590px,133vw,800px);padding:42px 5vw 24px}h1{font-size:17vw}#render{width:104%;top:62%;max-height:50%;object-fit:contain}.pill{margin-top:17px;padding:12px 18px}.foot{font-size:14px}.row{gap:7px}button{width:36px;height:36px}#grid,.pair{grid-template-columns:1fr;gap:32px}section{padding:44px 5vw}small{font-size:10px}}
 </style>
 <main id=top><header><a href="#top"><b>DM</b></a><nav><a href="#work">Work</a><a href="#motion">Motion</a><a href="#about">About</a><a href="https://kwmin23e07.myportfolio.com/about-time">Contact ↗</a></nav></header>
 <article><div><h1>Daniel Min</h1><p>Industrial Designer</p><a class=pill href="#work">Selected work　↓</a></div><img id=render src=hero.webp alt="BEOHOME 2 camera finishes">
 <div class="row foot"><a id=feature href="#p0">BEOHOME 2 ↗</a><div class=row><small id=num>01 / 03</small><button aria-label=Previous onclick="slide(-1)">←</button><button aria-label=Next onclick="slide(1)">→</button></div></div></article></main>
 <section id=work><h2>Selected work</h2><div id=grid></div></section>
-<section id=motion><h2>Design in motion</h2><div class=pair><div><video muted playsinline controls loop preload=metadata src="8b.mp4"></video><h3>BEOHOME 2</h3></div><div><video muted playsinline controls loop preload=metadata src="0c.mp4"></video><h3>Xbox Elite Series 2</h3></div></div><a class=pill href="https://www.youtube.com/watch?v=_YUbFOS8W-A">Banji process film ↗</a></section>
+<section id=motion><h2>Design in motion</h2><div class=pair><div><video autoplay muted playsinline controls loop preload=metadata width="974" height="618" aria-label="BEOHOME 2" src="8b.mp4?v=2"></video><h3>BEOHOME 2</h3></div><div><video autoplay muted playsinline controls loop preload=metadata width="1200" height="1240" aria-label="Xbox Elite Series 2" src="0c.mp4"></video><h3>Xbox Elite Series 2</h3></div></div><a class=pill href="https://www.youtube.com/watch?v=_YUbFOS8W-A">Banji process film ↗</a></section>
 <section id=about class=pair><h2>About Daniel</h2><div><p>I design consumer electronics and everyday objects. I start by learning how people use them, then work through sketches, physical prototypes and CAD to refine the details they touch.</p><a class=pill href="https://kwmin23e07.myportfolio.com/about-time">Get in touch ↗</a>　<a href="https://kwmin23e07.myportfolio.com/resume">Résumé ↗</a></div></section><footer>© Daniel Min<a href="#top">Back to top ↑</a></footer>
 <dialog id=detail><button aria-label="Close project" onclick="detail.close()">×</button><section id=content></section></dialog>
 <script src=counts.js></script><script>
@@ -23,7 +28,50 @@ const names=['BEOHOME 2','MAVI Gym Organizer','Banji','Xbox Elite Series 2','Mar
 let n=0
 function slide(d){n=(n+d+3)%3;let i=[0,2,3][n];render.src=i?'c'+i+'.webp':'hero.webp';render.alt=names[i];render.style.width=i?'min(53vw, 60vh)':'';render.style.right=i?'5%':'';if(i&&innerWidth<761){render.style.width='78%';render.style.right='11%'}feature.href='#p'+i;feature.textContent=names[i]+' ↗';num.textContent='0'+(n+1)+' / 03'}
 grid.innerHTML=[0,2,3,1,5,4,7,6].map(i=>'<a href="#p'+i+'"><figure><img loading=lazy alt="" src="c'+i+'.webp"></figure><div class=row><h3>'+names[i]+' ↗</h3><small>'+years[i]+'</small></div></a>').join('')
-function route(){if(!/^#p[0-7]$/.test(location.hash)){detail.close();return}let i=+location.hash.slice(-1);content.innerHTML='<small>Daniel Min / '+years[i]+'</small><h2>'+names[i]+'</h2><p>'+copy[i]+'</p>'+Array.from({length:counts[i]},(_,j)=>'<a href="'+i+'-'+j+'.webp"><img loading=lazy alt="'+names[i]+' — '+(j+1)+'" src="'+i+'-'+j+'.webp"></a>').join('')+'<a class=pill href="#p'+((i+1)%8)+'">Next project →</a>';detail.showModal();detail.scrollTop=0}
-detail.onclose=()=>{if(/^#p/.test(location.hash))history.replaceState(null,'','#work')};onhashchange=route;route()
+const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+const motionObserver = new IntersectionObserver(entries => {
+  for (const {target: video, isIntersecting} of entries) {
+    if (!isIntersecting || document.hidden || (detail.open && !detail.contains(video))) {
+      video.pause()
+    } else if (!reduced.matches) {
+      video.play().catch(() => {}) // Native controls remain available if playback is blocked.
+    }
+  }
+})
+function observeClips() {
+  motionObserver.disconnect()
+  for (const video of document.querySelectorAll('video')) {
+    video.autoplay = false // Let visibility govern playback, even on initial load.
+    if (reduced.matches || document.hidden || (detail.open && !detail.contains(video))) video.pause()
+    motionObserver.observe(video)
+  }
+}
+document.addEventListener('visibilitychange', observeClips)
+reduced.addEventListener('change', observeClips)
+
+function projectMedia(i,j) {
+  const clip = {'0-0':'8b.mp4?v=2','3-10':'0c.mp4'}[i+'-'+j]
+  if (clip) return document.querySelector('#motion video[src="'+clip+'"]').outerHTML
+  const file = i+'-'+j+'.webp'
+  return '<a href="'+file+'"><img loading=lazy alt="'+names[i]+' — '+(j+1)+'" src="'+file+'"></a>'
+}
+function route(){
+  if (!/^#p[0-7]$/.test(location.hash)) {detail.close();return}
+  const i=+location.hash.slice(-1)
+  content.innerHTML='<small>Daniel Min / '+years[i]+'</small><h2>'+names[i]+'</h2><p>'+copy[i]+'</p>'+
+    Array.from({length:counts[i]},(_,j)=>projectMedia(i,j)).join('')+
+    '<a class=pill href="#p'+((i+1)%8)+'">Next project →</a>'
+  detail.showModal()
+  detail.scrollTop=0
+  observeClips()
+}
+detail.onclose=()=>{
+  if(/^#p/.test(location.hash))history.replaceState(null,'','#work')
+  content.replaceChildren()
+  observeClips()
+}
+onhashchange=route
+observeClips()
+route()
 </script></html>
 
